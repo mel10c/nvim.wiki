@@ -1,8 +1,6 @@
-# Nordim
-
 A clean, and feature full nvim configuration template with nord colorscheme, written in lua
 
-## Folder structure
+# Folder structure
 
 Instead of the usual `init.vim`, lua configurations uses the `init.lua`, which is located at the exact same directory (under `~/.config`).
 Lua is a more structured and slimmer language compared to Vim Script. More detailed lua tutorial and explanation can be found here: [nvim-lua-guide](https://github.com/nanotee/nvim-lua-guide).
@@ -28,13 +26,13 @@ The folder structure for this configuration:
 See help with [`:help 'runtimepath'`](https://neovim.io/doc/user/options.html#'runtimepath')
 
 
-## Basic Editor settings
+# Basic Editor settings
 
 The [`init.lua`](https://github.com/mel10c/dotfiles/blob/master/contents/.config/nvim/init.lua) file is very very simple with only 2 lines of code, which is sourcing the `settings.lua` and the `mappings.lua`
 
 These 2 files are responsible for the basic editor settings of this configuration. (The part without plugins involved)
 
-### Settings
+## Settings
 
 The first file that the `init.lua` requires is this file: [`settings.lua`](https://github.com/mel10c/dotfiles/blob/master/contents/.config/nvim/lua/settings.lua)
 
@@ -50,7 +48,7 @@ This files contains all the `set` options normally found in Vim Script. There ar
 
 See help with lua syntax [here](https://github.com/nanotee/nvim-lua-guide#managing-vim-options)
 
-### Mappings
+## Mappings
 
 The second file that `init.lua` requires is the "basic" mapping file: [`mappings.lua`](https://github.com/mel10c/dotfiles/blob/master/contents/.config/nvim/lua/mappings.lua)
 
@@ -107,7 +105,7 @@ Again, this file is separated to a couple of sections
     * Use `<c-d>` to delete back
 - Lastly, it some basic and short plugin mappings that does not need *Whichkey* reminders
 
-## Plugins
+# Plugins
 
 To the plugins!
 
@@ -122,7 +120,7 @@ The most important file that is responsible for all the plugins is the [`init.lu
 
 Another important place, the plugin folder is located at [`nvim/lua/plugins`](https://github.com/mel10c/dotfiles/tree/master/contents/.config/nvim/lua/plugins). This folder contains individual configs for each plugin
 
-### Packer
+## Packer
 
 ![packer]()
 
@@ -133,7 +131,7 @@ This configuration uses [`Packer`](https://github.com/wbthomason/packer.nvim) as
     * This function checks configs packer to use floating window and compile with sync, very useful
 - After that, it startup with the function that takes in the `use` all of the other plugins in this configuration
 
-### Basic system plugs
+## Basic system plugs
 
 There are 4 plugins that are essential at startup to this configuration. These basic functional plugins does not have any additional configuration. All started in startup time except for `treesitter`.
 1. [`nvim-lua/plenary.nvim`](https://github.com/nvim-lua/plenary.nvim) -- plugin to enhance lua abilities
@@ -142,9 +140,9 @@ There are 4 plugins that are essential at startup to this configuration. These b
 4. [`nvim-treesitter/nvim-treesitter`](https://github.com/nvim-treesitter/nvim-treesitter) -- plugin to enhance highlights (can do more)
     - This plugin is lazy loaded with during the `BufRead` event
 
-### Appearance related plugins
+## Appearance related plugins
 
-#### [Which-key](https://github.com/folke/which-key.nvim)
+### [Which-key](https://github.com/folke/which-key.nvim)
 
 ![whichkey]()
 
@@ -152,17 +150,10 @@ There are 4 plugins that are essential at startup to this configuration. These b
 - **Usage**: Helps with `Telescope`, `Lsp` mappings mostly, also have register and mark support
 - **Config**: 
 
-#### Nightfox
+### Nightfox
 
 ![nightfox]()
 
 - Its `nordfox` is the BEST NORD THEME I found with nvim.
 - Also provides couple of other options, all come with treesitter support
 - LOVE that it provides enough contrast and syntax differences while maintain the nord color palate
-
-
-
-# TODO
-
-- Improve lspconfig
-- Change to lua snip

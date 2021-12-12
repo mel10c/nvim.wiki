@@ -1,4 +1,6 @@
-A clean, and feature full nvim configuration template with nord colorscheme, written in lua
+A clean, and feature full nvim configuration template with nord colorscheme, written in lua. 
+> Refer to the table of contents to the left to navigate.
+
 
 # Folder structure
 
@@ -23,22 +25,22 @@ The folder structure for this configuration:
 └── 🌑 init.lua
 ```
 
-See help with [`:help 'runtimepath'`](https://neovim.io/doc/user/options.html#'runtimepath')
+See more detailed help with [`:help 'runtimepath'`](https://neovim.io/doc/user/options.html#'runtimepath')
 
 
 # Basic Editor settings
 
-The [`init.lua`](https://github.com/mel10c/dotfiles/blob/master/contents/.config/nvim/init.lua) file is very very simple with only 2 lines of code, which is sourcing the `settings.lua` and the `mappings.lua`
+The [`init.lua`](https://github.com/mel10c/nvim/blob/master/init.lua) file is very very simple with a couple of lines of code, which is sourcing the `settings.lua`, `mappings.lua`, `util.lua` and requires a startup [plugin](https://github.com/lewis6991/impatient.nvim).
 
 These 2 files are responsible for the basic editor settings of this configuration. (The part without plugins involved)
 
 ## Settings
 
-The first file that the `init.lua` requires is this file: [`settings.lua`](https://github.com/mel10c/dotfiles/blob/master/contents/.config/nvim/lua/settings.lua)
+The first file that the `init.lua` requires is this file: [`settings.lua`](https://github.com/mel10c/nvim/blob/master/lua/settings.lua)
 
 This files contains all the `set` options normally found in Vim Script. There are 4 mains parts of the file:
 1. **Colorscheme**: 
-    - `Nordfox` theme under the nightfox plugin, explained [later](https://github.com/mel10c/dotfiles/blob/master/NVIM.md#Nightfox)
+    - `onenord` theme under the [onenord](https://github.com/mel10c/onenord.nvim) plugin, explained later.
 2. **Interface settings**
     - Contains all the `syntax`, `mouse`, `number` ... settings (view code for detail)
 3. **Editor settings**
@@ -50,9 +52,9 @@ See help with lua syntax [here](https://github.com/nanotee/nvim-lua-guide#managi
 
 ## Mappings
 
-The second file that `init.lua` requires is the "basic" mapping file: [`mappings.lua`](https://github.com/mel10c/dotfiles/blob/master/contents/.config/nvim/lua/mappings.lua)
+The second file that `init.lua` requires is the "basic" mapping file: [`mappings.lua`](https://github.com/mel10c/nvim/blob/master/lua/mappings.lua)
 
-Since this config also use the `whichkey` plugin, this mapping file only contains some of the "correction" mapping that helps to improve the vim experience. Please not that these "correction" is very personal, they are just the ones that fit with me.
+Since this config also use the `whichkey` plugin, this mapping file only contains some of the "correction" mapping that helps to improve the vim experience. Please note that these "correction" is very personal, they are just the ones that fit with me.
 
 Again, this file is separated to a couple of sections
 
@@ -79,13 +81,12 @@ Again, this file is separated to a couple of sections
 - Then, the next section is about the window navigation for nvim
     * Used `Sl` and `Sj` to split left and down
     * `<leader>` + `hjkl` to navigate between splits
-    * Finally, the 4 arrow keys to resize the windows
+    * And the 4 arrow keys to resize the windows
 - The next section is about enhancing editing
 
     | keys        | fix                                  | function                                                     |
     |-------------|--------------------------------------|--------------------------------------------------------------|
     | `y`         | y`]                                  | yank and go to end of selection in visual mode               |
-    | `Y`         | `y$`                                 | yank till end of line in normal mode                         |
     | `Y`         | `"+y`                                | yank to system clip baord in visual mode                     |
     | `p`         | `"_dP`                               | replace in visual mode without messing up register           |
     | `,p`        | `"_diwP`                             | repalce the word under cursor with last yank in normal mode  |
@@ -99,7 +100,7 @@ Again, this file is separated to a couple of sections
     | `<c-l>`     | <c-g>u<Esc>[s1z=`]a<c-g>u            | auto correct speeling (REALLY HANDY)                         |
 
 - The next section is about mapping Emacs-style basic navigation in insert mode
-    * Come handy with MacOs's system wide emacs support
+    * Come handy with MacOS's system wide Emacs support
     * Use the control key (`<c->`) with `f, b, n, p` to navigate left, right, down, up
     * Use `<c-a>` and `<c-e>` to go to beginning and end of line
     * Use `<c-d>` to delete back
@@ -109,51 +110,156 @@ Again, this file is separated to a couple of sections
 
 To the plugins!
 
-Before getting started, there are 2 helper functions that is very useful to get plugins started, they are stored in the [`util.lua`](https://github.com/mel10c/dotfiles/blob/master/contents/.config/nvim/lua/util.lua). Both were taken from the [nvchad's](https://github.com/NvChad/NvChad) config.
-1. lazy load
-2. Disabling some unused plugins
+Before getting started, there are 2 helper functions that is very useful to get plugins started, they are stored in the [`util.lua`](https://github.com/mel10c/nvim/blob/master/lua/util.lua). Both were taken from the [nvchad's](https://github.com/NvChad/NvChad) config. These functions can help to improve the startup time for nvim.
+1. lazy load (used in init.lua for the plugins)
+2. Disabling some unused plugins (used in the init.lua for nvim)
 
 ---
 
 The most important file that is responsible for all the plugins is the [`init.lua`](https://github.com/mel10c/dotfiles/blob/master/contents/.config/nvim/plugin/init.lua) file under the `plugin` folder. Note that this file is auto loaded.
-- At the beginning of the file, it requires the `disable()` function from the `util` file
 
-Another important place, the plugin folder is located at [`nvim/lua/plugins`](https://github.com/mel10c/dotfiles/tree/master/contents/.config/nvim/lua/plugins). This folder contains individual configs for each plugin
+Another important reference to keep in mind is the plugin folder located at [`nvim/lua/plugins`](https://github.com/mel10c/nvim/tree/master/lua/plugins). This folder contains individual configs for each plugin
 
 ## Packer
 
-![packer]()
+<img src="image/packer.png" alt="packer" width="500">
+
+<!-- TODO: Use gif instead to show sync and status -->
 
 This configuration uses [`Packer`](https://github.com/wbthomason/packer.nvim) as the plugin manager. It is a clean and easy one, with lots of community support.
 
-- At the beginning of the `plugin/init.lua` file, it contains a auto install script for packer
-- It also requires the configurations for packer, with the function `packer` in the file [`plugins.misc`](https://github.com/mel10c/dotfiles/blob/master/contents/.config/nvim/lua/plugins/misc.lua) file
-    * This function checks configs packer to use floating window and compile with sync, very useful
+- At the beginning of the `plugin/init.lua` file, it contains a auto install script for packer (commented out for now)
+- It also requires the configurations for packer, with the function `packer` in the file [`plugins.misc`](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L107-L129) file
+    * This function configs packer to use floating window for compile with sync, nice looking.
 - After that, it startup with the function that takes in the `use` all of the other plugins in this configuration
 
 ## Basic system plugs
 
-There are 4 plugins that are essential at startup to this configuration. These basic functional plugins does not have any additional configuration. All started in startup time except for `treesitter`.
+There are 4 plugins that are essential at startup to this configuration. These basic functional plugins does not have any additional configuration. All started in startup time except for `treesitter`, which auto loads in `BufRead`. Read more about autocmd in the help [doc](https://neovim.io/doc/user/autocmd.html).
 1. [`nvim-lua/plenary.nvim`](https://github.com/nvim-lua/plenary.nvim) -- plugin to enhance lua abilities
 2. [`wbthomason/packer.nvim`](https://github.com/wbthomason/packer.nvim) -- packer's plugin to manage itself
 3. [`lewis6991/impatient.nvim`](https://github.com/lewis6991/impatient.nvim) -- plugin to improve nvim startup time
 4. [`nvim-treesitter/nvim-treesitter`](https://github.com/nvim-treesitter/nvim-treesitter) -- plugin to enhance highlights (can do more)
-    - This plugin is lazy loaded with during the `BufRead` event
+    - This plugin is auto loaded in the `BufRead` event.
 
 ## Appearance related plugins
 
-### [Which-key](https://github.com/folke/which-key.nvim)
+### [which-key](https://github.com/folke/which-key.nvim)
 
-![whichkey]()
+<img src="image/whichkey.png" alt="whichkey" width="500">
+
+<!-- TODO: Use gif instead to show float window for <space> and <"> and <,> -->
 
 - **Purpose**: A plugin that helps with remembering the mappings in nvim
 - **Usage**: Helps with `Telescope`, `Lsp` mappings mostly, also have register and mark support
-- **Config**: 
+- **Config**: [plugins.whichkey](https://github.com/mel10c/nvim/blob/master/lua/plugins/which-key.lua)
 
-### Nightfox
+### Colorschemes
 
-![nightfox]()
+<img src="image/onenord.png" alt="onenord" width="500">
 
-- Its `nordfox` is the BEST NORD THEME I found with nvim.
-- Also provides couple of other options, all come with treesitter support
-- LOVE that it provides enough contrast and syntax differences while maintain the nord color palate
+- **Purpose**: A wonderful contrasting while still nordic colorscheme.
+- **Usage**: Makes a good looking UI. Support many plugins (which-key, packer, cmp ... etc.)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L21-L26)
+- Plugins:
+    * [onenord.nvim](https://github.com/mel10c/onenord.nvim) - This plugin is my personalized config based on this wonderful [colorscheme](https://github.com/rmehri01/onenord.nvim)
+    * [nightfox.nvim](https://github.com/EdenEast/nightfox.nvim) - Its `nordfox` option is the one of the best nord theme with good treesiter support
+
+
+### [nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons)
+
+<img src="image/devicon.png" alt="devicon" width="500">
+
+- **Purpose**: A UI enhancement plugin
+- **Usage**: Add icons to a lot of UI plugins (nvim-tree, telescope, galaxyline, ... etc)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L169-L188)
+
+
+### [galaxyline.nvim](https://github.com/glepnir/galaxyline.nvim)
+
+<img src="image/statusline_square.jpeg" alt="statusline_square" width="500">
+
+<img src="image/statusline_round.jpeg" alt="statusline_round" width="500">
+
+- **Purpose**: Get access to status info in a pretty way.
+- **Usage**: For knowing mode, file directory, file name, lsp diagnosis, GitHub status, 
+- **Config**: [plugins.statusline](https://github.com/mel10c/nvim/blob/master/lua/plugins/statusline.lua), [plugins.statusline_square](https://github.com/mel10c/nvim/blob/master/lua/plugins/statusline_square.lua)
+
+
+### [indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim)
+
+<img src="image/indentline.png" alt="indentline" width="500">
+
+- **Purpose**: Make the indents easier to read
+- **Usage**: For all files types that has indents
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L28-L48)
+
+
+### [dashboard-nvim](https://github.com/glepnir/dashboard-nvim)
+
+<img src="image/dashboard.png" alt="dashboard" width="500">
+
+- **Purpose**: A better looking and convenient startup page.
+- **Usage**: Provide shortcuts for packer sync, packer status, lsp stats, and other telescope shortcuts.
+- **Config**: [plugins.dashboard](https://github.com/mel10c/nvim/blob/master/lua/plugins/dashboard.lua)
+
+
+### [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)
+
+![gif]
+<!-- TODO: Use gif to show git signs on sidebar -->
+
+- **Purpose**: Make git status more visible in buffers
+- **Usage**: Lazyloads for all git files.
+- **Config**: [plugins.gitsigns](https://github.com/mel10c/nvim/blob/master/lua/plugins/gitsigns.lua)
+
+
+### [nvim-tree.lua](https://github.com/kyazdani42/nvim-tree.lua)
+
+<img src="image/devicon.png" alt="devicon" width="500">
+
+<!-- TODO: Use gif to open and close tree -->
+
+- **Purpose**: Easy navigation for file explore, also has a pretty UI
+- **Usage**: File navigation outside of the current directory.
+- **Config**: [plugins.NvimTree](https://github.com/mel10c/nvim/blob/master/lua/plugins/NvimTree.lua)
+
+
+### [Comment.nvim](https://github.com/numToStr/Comment.nvim)
+
+<!-- TODO: Use gif to comment, uncomment, gco, gcO, gcA, gcw -->
+
+- **Purpose**: Easy comment and uncomments, audo match format to current file type
+- **Usage**: All file when commenting.
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L50-L56)
+
+
+### [vim-matchup](https://github.com/andymass/vim-matchup)
+
+> ‼️ A vim plugin, NOT WRITTEN IN LUA
+
+<!-- TODO: Use gif to show match highlights and jumping between them -->
+
+- **Purpose**: Make matching easy to see and navigate/
+- **Usage**: Hover on the pair, it would highlight another pair (color depends of colorscheme). Use `%` to jump.
+- **Config**: No config (its a vim plugin, not written for nvim, in VimL, not Lua)
+
+
+### [vim-easy-align](https://github.com/junegunn/vim-easy-align)
+
+> ‼️ A vim plugin, NOT WRITTEN IN LUA
+
+<!-- TODO: Use gif to show comments that aligns signs -->
+
+- **Purpose**: Make alignment easier
+- **Usage**: Lazyloaded (only loads if `EasyAlign` is entered as a commend)
+- **Config**: No config (its a vim plugin, not written for nvim, in VimL, not Lua)
+
+
+### [dressing.nvim](https://github.com/stevearc/dressing.nvim)
+
+<!-- TODO: Use gif to rename or quick actions -->
+
+- **Purpose**: A good UI for native lsp actions. Takes advantage of nvim 0.6 updates on UI.
+- **Usage**: For rename(refactor), quick actions (using Telescope UI)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L161-L167)

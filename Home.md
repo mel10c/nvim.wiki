@@ -140,7 +140,6 @@ There are 4 plugins that are essential at startup to this configuration. These b
 4. [`nvim-treesitter/nvim-treesitter`](https://github.com/nvim-treesitter/nvim-treesitter) -- plugin to enhance highlights (can do more)
     - This plugin is auto loaded in the `BufRead` event.
 
----
 
 ## Appearance related plugins
 
@@ -295,10 +294,38 @@ There are 4 plugins that are essential at startup to this configuration. These b
 - **Usage**: Uses telescope's UI, lazyloads by command `TodoTelescope`
 - **Config**: [plugins.todo](https://github.com/mel10c/nvim/blob/master/lua/plugins/todo.lua)
 
-
----
-
 ## Editor related plugins
+
+### [nvim-autopairs](https://github.com/windwp/nvim-autopairs)
+
+<img src="image/autopair.gif" alt="autopair" width="500">
+
+- **Purpose**: Helpful for auto completing braces in writing.
+- **Usage**: In all files.
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L79-L90)
+
+
+### [vim-surround](https://github.com/tpope/vim-surround)
+
+<img src="image/surround.gif" alt="surround" width="500">
+
+> ‼️ A vim plugin, NOT WRITTEN IN LUA
+
+- **Purpose**: Fast changing of braces and other symbols
+- **Usage**: With commands `cs+` braces to change, `ds+` braces to delete, select than `S` to add. Read more in its GitHub repo.
+- **Config**: No config (its a vim plugin, not written for nvim, in VimL, not Lua)
+
+
+### [bullets.vim](https://github.com/dkarter/bullets.vim)
+
+<img src="image/bullets.png" alt="bullets" width="500">
+
+> ‼️ A vim plugin, NOT WRITTEN IN LUA
+
+- **Purpose**: Fast add bullet points in markdown files.
+- **Usage**: Lazyload for markdown or pandoc files
+- **Config**: No config (its a vim plugin, not written for nvim, in VimL, not Lua)
+
 
 ### [Comment.nvim](https://github.com/numToStr/Comment.nvim)
 
@@ -313,7 +340,7 @@ There are 4 plugins that are essential at startup to this configuration. These b
 
 > ‼️ A vim plugin, NOT WRITTEN IN LUA
 
-<!-- TODO: Use gif to show match highlights and jumping between them -->
+<img src="image/matchup.gif" alt="matchup" width="500">
 
 - **Purpose**: Make matching easy to see and navigate/
 - **Usage**: Hover on the pair, it would highlight another pair (color depends of colorscheme). Use `%` to jump.
@@ -324,7 +351,7 @@ There are 4 plugins that are essential at startup to this configuration. These b
 
 > ‼️ A vim plugin, NOT WRITTEN IN LUA
 
-<!-- TODO: Use gif to show comments that aligns signs -->
+<img src="image/easyAlign.gif" alt="easyAlign" width="500">
 
 - **Purpose**: Make alignment easier
 - **Usage**: Lazyloaded (only loads if `EasyAlign` is entered as a commend)
@@ -333,7 +360,7 @@ There are 4 plugins that are essential at startup to this configuration. These b
 
 ### [dressing.nvim](https://github.com/stevearc/dressing.nvim)
 
-<!-- TODO: Use gif to rename or quick actions -->
+<img src="image/dressing.gif" alt="dressing" width="500">
 
 - **Purpose**: A good UI for native lsp actions. Takes advantage of nvim 0.6 updates on UI.
 - **Usage**: For rename(refactor), quick actions (using Telescope UI)

@@ -392,7 +392,7 @@ There are 4 plugins that are essential at startup to this configuration. These b
 
 ### [nvim-cmp](https://github.com/hrsh7th/nvim-cmp)
 
-<img src="im/cmp.png" alt="cmp" width="500">
+<img src="image/cmp.png" alt="cmp" width="500">
 
 - **Purpose**: Autocompletion plugin framework
 - **Usage**: Require other sources to work fully
@@ -422,7 +422,7 @@ There are 4 plugins that are essential at startup to this configuration. These b
 
 #### [cmp-path](https://github.com/hrsh7th/cmp-path)
 
-<img src="image/cmp-pathth.png" alt="cmp-pathth" width="500">
+<img src="image/cmp-path.png" alt="cmp-path" width="500">
 
 - Source for files and folders directory completion.
 

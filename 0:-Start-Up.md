@@ -75,8 +75,8 @@ Refer to this [page](https://github.com/mel10c/nvim/wiki/2:-Appearance-Related-P
 
 ## Editor Related Plugins
 
-Refer to this [page](3:-Editor-Related-Plugins)
+Refer to this [page](https://github.com/mel10c/nvim/wiki/3:-Editor-Related-Plugins)
 
 ## LSP + Cmp Plugins
 
-Refer to this [page](4:-Lsp---Cmp-Plugins)
+Refer to this [page](https://github.com/mel10c/nvim/wiki/4:-Lsp-&-Cmp-Plugins)

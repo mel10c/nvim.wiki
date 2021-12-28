@@ -29,7 +29,7 @@ See more detailed help with [`:help 'runtimepath'`](https://neovim.io/doc/user/o
 
 # Basic Editor settings
 
-Refer to this [page](https://github.com/mel10c/nvim/wiki/2:-Editor-Settings)
+Refer to this [page](https://github.com/mel10c/nvim/wiki/1:-Editor-Settings)
 
 # Plugins
 
@@ -71,7 +71,7 @@ There are 4 plugins that are essential at startup to this configuration. These b
 
 ## LSP + Cmp Plugins
 
-Refer to this [page](https://github.com/mel10c/nvim/wiki/1:-Lsp-&-Cmp-Plugins)
+Refer to this [page](https://github.com/mel10c/nvim/wiki/2:-Lsp-&-Cmp-Plugins)
 
 ## Appearance Related Plugins
 

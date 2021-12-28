@@ -29,7 +29,7 @@ See more detailed help with [`:help 'runtimepath'`](https://neovim.io/doc/user/o
 
 # Basic Editor settings
 
-Refer to this [page](https://github.com/mel10c/nvim/wiki/1:-Editor-Settings)
+Refer to this [page](https://github.com/mel10c/nvim/wiki/2:-Editor-Settings)
 
 # Plugins
 
@@ -68,15 +68,17 @@ There are 4 plugins that are essential at startup to this configuration. These b
 4. [`nvim-treesitter/nvim-treesitter`](https://github.com/nvim-treesitter/nvim-treesitter) -- plugin to enhance highlights (can do more)
     - This plugin is auto loaded in the `BufRead` event.
 
+
+## LSP + Cmp Plugins
+
+Refer to this [page](https://github.com/mel10c/nvim/wiki/1:-Lsp-&-Cmp-Plugins)
+
 ## Appearance Related Plugins
 
-Refer to this [page](https://github.com/mel10c/nvim/wiki/2:-Appearance-Related-Plugins)
+Refer to this [page](https://github.com/mel10c/nvim/wiki/3:-Appearance-Related-Plugins)
 
 
 ## Editor Related Plugins
 
-Refer to this [page](https://github.com/mel10c/nvim/wiki/3:-Editor-Related-Plugins)
+Refer to this [page](https://github.com/mel10c/nvim/wiki/4:-Editor-Related-Plugins)
 
-## LSP + Cmp Plugins
-
-Refer to this [page](https://github.com/mel10c/nvim/wiki/4:-Lsp-&-Cmp-Plugins)

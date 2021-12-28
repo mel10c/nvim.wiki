@@ -6,7 +6,7 @@
 
 - **Purpose**: Helpful for auto completing braces in writing.
 - **Usage**: In all files.
-- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L79-L90)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L84-L95)
 
 
 ### [vim-surround](https://github.com/tpope/vim-surround)
@@ -20,24 +20,13 @@
 - **Config**: No config (its a vim plugin, not written for nvim, in VimL, not Lua)
 
 
-### [bullets.vim](https://github.com/dkarter/bullets.vim)
-
-<img src="image/bullets.png" alt="bullets" width="500">
-
-> ‼️ A vim plugin, NOT WRITTEN IN LUA
-
-- **Purpose**: Fast add bullet points in markdown files.
-- **Usage**: Lazyload for markdown or pandoc files
-- **Config**: No config (its a vim plugin, not written for nvim, in VimL, not Lua)
-
-
 ### [Comment.nvim](https://github.com/numToStr/Comment.nvim)
 
 <img src="image/comment.gif" alt="comment" width="500">
 
 - **Purpose**: Easy comment and uncomments, audo match format to current file type
 - **Usage**: All file when commenting.
-- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L50-L56)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L55-L61)
 
 
 ### [vim-matchup](https://github.com/andymass/vim-matchup)
@@ -68,4 +57,4 @@
 
 - **Purpose**: A good UI for native lsp actions. Takes advantage of nvim 0.6 updates on UI.
 - **Usage**: For rename(refactor), quick actions (using Telescope UI)
-- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L161-L167)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L166-L172)

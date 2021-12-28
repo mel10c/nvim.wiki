@@ -6,7 +6,7 @@
 
 - **Purpose**: Easy config for native built in LSP (coc like functions)
 - **Usage**: For all files that has lsp installed
-- **Config**: [plugins.lspconfig](https://github.com/mel10c/nvim/blob/master/lua/plugins/lspconfig.lua)
+- **Config**: [lsp.handlers](https://github.com/mel10c/nvim/blob/master/lua/lsp/handlers.lua)
 
 
 ### [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer)
@@ -14,8 +14,8 @@
 <img src="image/lspinstall.png" alt="lspinstall" width="500">
 
 - **Purpose**: A easy way to install and config lsp servers for required languages. Has a great UI as well.
-- **Usage**: Use `LspInstall +` language name to install, 
-- **Config**: configured in the same file as [lspconfig](https://github.com/mel10c/nvim/blob/master/lua/plugins/lspconfig.lua)
+- **Usage**: Use `LspInstall +` language name to install,
+- **Config**: configured in the same file as [lsp.init](https://github.com/mel10c/nvim/blob/master/lua/lsp/init.lua)
 
 
 ## Completion related plguins

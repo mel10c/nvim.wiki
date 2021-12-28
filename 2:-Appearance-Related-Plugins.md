@@ -15,7 +15,7 @@
 
 - **Purpose**: A wonderful contrasting while still nordic colorscheme.
 - **Usage**: Makes a good looking UI. Support many plugins (which-key, packer, cmp ... etc.)
-- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L21-L26)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L7-L26)
 - Plugins:
     * [nightfox.nvim](https://github.com/EdenEast/nightfox.nvim) - Its `nordfox` option is the one of the best nord theme with good treesiter support
     * [onenord.nvim](https://github.com/mel10c/onenord.nvim) - This plugin is my personalized config based on this wonderful [colorscheme](https://github.com/rmehri01/onenord.nvim)
@@ -27,7 +27,7 @@
 
 - **Purpose**: A UI enhancement plugin
 - **Usage**: Add icons to a lot of UI plugins (nvim-tree, telescope, galaxyline, ... etc)
-- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L169-L188)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L174-L193)
 
 
 ### [galaxyline.nvim](https://github.com/glepnir/galaxyline.nvim)
@@ -37,7 +37,7 @@
 <img src="image/statusline_round.jpeg" alt="statusline_round" width="500">
 
 - **Purpose**: Get access to status info in a pretty way.
-- **Usage**: For knowing mode, file directory, file name, lsp diagnosis, GitHub status, 
+- **Usage**: For knowing mode, file directory, file name, lsp diagnosis, GitHub status,
 - **Config**: [plugins.statusline](https://github.com/mel10c/nvim/blob/master/lua/plugins/statusline.lua), [plugins.statusline_square](https://github.com/mel10c/nvim/blob/master/lua/plugins/statusline_square.lua)
 
 
@@ -55,7 +55,7 @@
 
 - **Purpose**: Make the indents easier to read
 - **Usage**: For all files types that has indents
-- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L28-L48)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L28-L53)
 
 
 ### [dashboard-nvim](https://github.com/glepnir/dashboard-nvim)
@@ -100,7 +100,7 @@
 
 - **Purpose**: Good clipboard manager inside nvim
 - **Usage**: Use telescope as the UI to select clipboard history.
-- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L190-L223)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L195-L230)
 
 
 ### [symbols-outline](https://github.com/simrat39/symbols-outline.nvim)
@@ -118,7 +118,7 @@
 
 - **Purpose**: Convenient color display inside buffer
 - **Usage**: Lazyloads by command: `ColorizerToggle`
-- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L58-L77)
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L63-L82)
 
 
 ### [vim-table-mode](https://github.com/dhruvasagar/vim-table-mode)
@@ -140,7 +140,7 @@
 
 - **Purpose**: A good helper plugin for writing latex (can compile in real time)
 - **Usage**: Lazyloads in tex file only. `<leader>x` are shortcuts to compile the file
-- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L150-L159), config are global variables
+- **Config**: [plugins.misc](https://github.com/mel10c/nvim/blob/master/lua/plugins/misc.lua#L155-L164), config are global variables
 
 
 ### [todo-comments](https://github.com/folke/todo-comments.nvim)
